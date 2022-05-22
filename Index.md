@@ -2,9 +2,11 @@
 
 # Storage
 
+- IPFS integration
+
 # Social
 
-# Scraping
+# Automation
 
 # UX
 
