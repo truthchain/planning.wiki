@@ -1,10 +1,10 @@
 # Scope
 
-We aim to catalog any fact about reality:
+The truthchain system aims to be a catalog of every fact or claim about reality, including the justification. By fact/claim we mean:
 - things that happened
 - things that were said
 - things that were observed
-- ...anything with a date and location.
+- ...anything with a date and a place.
 
 This covers all science and all history including current events. All types of observations are representable: firsthand, secondhand, and beyond.
 
@@ -14,7 +14,7 @@ Authorship is a critical piece of this system. All events must be associated wit
 - an occurrence was observed _by someone_.
 - the words were heard _by someone_.
 - the web page was scraped _by someone_.
-- the screenshot was made _by someone_.
+- the artifact was uploaded _by someone_.
 
 Without authorship we cannot trace the provenance of claims, which is the root problem of the current internet and social media.
 
