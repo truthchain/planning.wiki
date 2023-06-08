@@ -56,7 +56,7 @@ Calculating reliability is a hard problem, but _if it can be done_, it is done i
 
 # Bad Logic
 
-Claims are nothing without logic, because the vast majority of knowledge is **conclusions** based on claims. When claims are assembled in a statement with logic, it yields a conclusion. This statement is called an "argument".
+Claims are nothing without logic, because the vast majority of knowledge are **conclusions** based on claims. When claims are assembled in a statement with logic, it yields a conclusion. This statement is called an "argument".
 
 A conclusion may then be included in another argument. In fact claims aren't the only elements of an argument; an argument may have claims, assumptions, and other conclusions. If an argument uses a conclusion from another argument, it depends on that other argument. So conclusions may depend on other conclusions. So knowledge forms a graph (specifically a DAG where the leaves are either claims or assumptions).
 
