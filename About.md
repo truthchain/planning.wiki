@@ -22,7 +22,7 @@ Without authorship we cannot trace the **provenance** of claims, which is the ro
 # Truth
 Ironically, even though the name of this project is "truthchain", truth is actually never provable. Instead, everything is a claim (hearsay) and we must determine the **reliability** of each claim, and in turn their conclusions.
 
-For a person, your strongest proof is when you directly observe something. Everything else is hearsay to you (stuff you heard). If you want to prove your direct observation to another person, you can't, because your claim is hearsay to them. All hearsay must be vetted (who said it, and are they lying, and are they competent?). There is always a measure of doubt. And since there is doubt, nothing can be ever be absolutely proven. Instead, we deal with measures of reliability.
+As a person, your strongest proof is when you directly observe something. Everything else is hearsay to you (things you have heard). If you want to prove your direct observation to another person, you can't, because your claim is hearsay to them. All hearsay must be vetted (who said it, and are they lying, and are they competent?). After vetting, there always remains a measure of doubt. And since there is doubt, nothing can be ever be absolutely proven. Instead, we deal with measures of reliability.
 
 So, regarding truth, the only real truth is that either _you saw something_ or that _you heard someone tell it to you_, and if it's the latter then the truth is only _that you heard it_. Similarly, in a computer system, its direct observation is only that it saw a claim. This is explained in further detail on other pages.
 
