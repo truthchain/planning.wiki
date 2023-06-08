@@ -16,7 +16,7 @@ Authorship is a critical piece of this system. All events must be associated wit
 - the web page was scraped _by someone_.
 - the artifact was uploaded _by someone_.
 
-Without authorship we cannot trace the provenance of claims, which is the root problem of the current internet and social media.
+Without authorship we cannot trace the **provenance** of claims, which is the root problem of the current internet and social media.
 
 
 # Truth
