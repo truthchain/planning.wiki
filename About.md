@@ -68,9 +68,9 @@ The technicals of how to detect bad logic will be an interesting challenge invol
 
 As they say in philosophy, "at some point you need to know (i.e. assume) _something_". You may have noticed our necessity on reliable authors, for corroborating claims. But how does the truthchain system know who is reliable or not? It can't, or rather it shouldn't. These assumptions must be made either by individual users or by gateways or aggregators.
 
-The whole system — all of the claims and counterclaims and votes — form a network of deterministic logic whereby the reliability scores of claims or facts depend on whom you choose to trust. You may theorize ways of making this user friendly, or promote generally recognized reliable sources.
+The whole system — all of the claims and counterclaims and votes — form a network of deterministic logic whereby the reliability scores of claims or facts depend on whom you choose to trust. You may theorize ways of making this user friendly, or promote lists of generally recognized reliable sources.
 
-The fact that trust must be assumed is not as bad as you may think. The truthchain system allows for the tree of knowledge to be explorable. So even though a gateway or aggregator may answer "yes, fact ABC is true", it can also explain its justification by allowing the user to explore the dependent arguments and their elements and the reliability scores for each element, and the justification for each of those (it's turtles all the way down). So the user can explore the tree to see _exactly why_ fact "ABC" is regarded as true.
+The fact that trust must be assumed is not as bad as you may think. The truthchain system allows for the tree of knowledge to be explorable. So even though a gateway or aggregator may answer "yes, fact ABC is true", it can also explain its justification by allowing the user to explore the dependent arguments and their elements and the reliability scores for each element, and the justification for each of those (turtles all the way down). So the user can explore the tree to see _exactly why_ fact "ABC" is regarded as true.
 
 
 # Censorship
